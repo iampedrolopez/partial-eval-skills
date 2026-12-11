@@ -1,0 +1,15 @@
+# Downloaded textbook PDF and extracted intermediate artifacts (do not commit copyrighted book text)
+sources/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS & editor junk
+.DS_Store
+*.swp
+.idea/
+.vscode/
