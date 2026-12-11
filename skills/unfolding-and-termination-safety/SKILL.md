@@ -2,14 +2,8 @@
 name: unfolding-and-termination-safety
 description: >-
   Enforce call-unfolding safety, work preservation, strictness/purity invariants, and provable
-  termination when building or debugging partial evaluators, compiler inliners, macro expanders,
-  or JIT unrollers. Use when specialization hangs in infinite loops, explodes runtime complexity
-  via expression duplication, alters side effects or call-by-value divergence, or needs
-  generalization, let-insertion, sp-functions, call-history guards, or size-change BTA. Do not
-  use for binding-time improvements (use binding-time-engineering), specializer IR/worklist
-  design from scratch (use specializer-architecture), general BTA/0-CFA/points-to analysis (use
-  program-analysis-for-staging), or superlinear pipeline fusion (use
-  program-transformation-and-fusion).
+  termination in partial evaluators, inliners, macro expanders, or JIT unrollers when
+  specialization hangs, duplicates side effects, or explodes runtime work.
 ---
 
 # Unfolding Control, Work Preservation & Termination Guarantees

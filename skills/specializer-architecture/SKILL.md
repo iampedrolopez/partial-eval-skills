@@ -1,17 +1,9 @@
 ---
 name: specializer-architecture
 description: >-
-  Architect and implement polyvariant partial evaluators, staged compilers, macro
-  expanders, and code generators using offline two-level IRs, online tagged-sum
-  reducers, explicit `lift` coercions, `pending`/`marked` worklists, liveness-pruned
-  cache keys, on-the-fly transition compression, and fresh-name hygiene. Use when
-  building the core IR, data structures, and execution loop of a specializer or
-  staged AST engine. Do not use for ROI/optimality triage (`partial-eval-triage`),
-  termination/unfolding safety (`unfolding-and-termination-safety`), binding-time
-  refactors (`binding-time-engineering`), BTA/0-CFA/points-to analysis
-  (`program-analysis-for-staging`), Futamura/cogen towers (`futamura-staged-compilation`),
-  deforestation/fusion (`program-transformation-and-fusion`), or C/Prolog/closure
-  extensions (`higher-order-and-imperative-pe`).
+  Architect polyvariant partial evaluators, staged compilers, and AST engines using two-level
+  IRs, explicit lift coercions, pending/marked worklists, liveness-pruned cache keys,
+  transition compression, and fresh-name hygiene.
 ---
 
 # Polyvariant Specializer Architecture, Two-Level IRs & Hygiene

@@ -26,6 +26,7 @@ REQUIRED_SKILL_HEADINGS = [
 MAX_SKILL_MD_LINES = 300
 MIN_SKILL_MD_LINES = 40
 MIN_DESCRIPTION_CHARS = 60
+MAX_DESCRIPTION_CHARS = 300
 EXPECTED_TOTAL_ITEMS = 110
 
 
@@ -147,6 +148,10 @@ def validate_skill_dir(skill_dir: Path, repo_root: Path) -> Tuple[List[str], Set
         elif len(desc) < MIN_DESCRIPTION_CHARS:
             errors.append(
                 f"{slug}/SKILL.md: description too short ({len(desc)} chars < {MIN_DESCRIPTION_CHARS})."
+            )
+        elif len(desc) > MAX_DESCRIPTION_CHARS:
+            errors.append(
+                f"{slug}/SKILL.md: description too long for catalog budget ({len(desc)} chars > {MAX_DESCRIPTION_CHARS})."
             )
 
     # Check required headings (case-insensitive substring match on markdown headings)

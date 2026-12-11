@@ -1,20 +1,9 @@
 ---
 name: program-transformation-and-fusion
 description: >-
-  Guides beyond-partial-evaluation program transformations—lazy deforestation,
-  Turchin supercompilation, Burstall-Darlington fold/unfold (tupling and
-  accumulation), left-linear non-overlapping term-rewriting IRs, and amortized
-  symbolic composition—to eliminate intermediate allocations across multi-pass
-  pipelines and achieve superlinear speedups. Use when standard partial
-  evaluation hits its linear-speedup barrier, when fusing stream/iterator/tensor
-  pipelines, or when building rewrite-based online optimizers. Do NOT use for
-  cost/ROI triage of standard PE (partial-eval-triage), offline BTA/static
-  analyses (program-analysis-for-staging), binding-time refactors
-  (binding-time-engineering), Futamura interpreter compilation
-  (futamura-staged-compilation), two-level offline specializer engineering
-  (specializer-architecture), termination/work-preservation fixes in standard
-  PE (unfolding-and-termination-safety), or C/Prolog/closure specialization
-  (higher-order-and-imperative-pe).
+  Apply deforestation, supercompilation, fold/unfold tupling, and term-rewriting fusion to
+  eliminate intermediate allocations across multi-pass pipelines and break partial
+  evaluation's linear speedup barrier.
 ---
 
 # Program Transformation, Supercompilation & Pipeline Fusion

@@ -1,16 +1,9 @@
 ---
 name: program-analysis-for-staging
 description: >-
-  Designs and implements sound static program analyses that drive staging,
-  partial evaluation, and type-safe code generation: finite-height abstract
-  interpretation, uniform/pointwise/polyvariant BTA, Henglein's near-linear
-  constraint BTA, 0-CFA closure analysis, Andersen birthplace points-to
-  analysis, and Launchbury domain projections with fibre unboxing. Use when
-  building or verifying static staging/taint/alias analyzers or binding-time
-  type checkers. Do not use for cost/ROI triage (use partial-eval-triage),
-  semantics-preserving source rewrites (use binding-time-engineering),
-  unfolding/termination guards (use unfolding-and-termination-safety), or
-  specializer kernel construction (use specializer-architecture).
+  Design sound static analyses for staging, taint, and alias checking: abstract
+  interpretation, fixpoint and Henglein constraint BTA, 0-CFA closure analysis, Andersen
+  points-to analysis, and Launchbury domain projections.
 ---
 
 # Program Analysis for Staging: Abstract Interpretation, BTA, 0-CFA, Points-To & Projections

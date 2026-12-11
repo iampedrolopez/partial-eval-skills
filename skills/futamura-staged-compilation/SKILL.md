@@ -1,20 +1,9 @@
 ---
 name: futamura-staged-compilation
 description: >-
-  Guides interpreter-to-compiler specialization, Futamura projections (1/2/3),
-  direct generating extensions (gex/cogen), metalanguage tower collapse,
-  binding-time-clean interpreter architecture, and three-stage compiler
-  bootstrapping. Use when compiling a DSL, query engine, or rule interpreter by
-  specialization, designing a staged code generator in a typed or untyped host,
-  collapsing stacked interpreter layers, or bootstrapping a self-hosting
-  compiler/specializer. Do not use for ROI triage or Jones Optimality
-  benchmarking (use partial-eval-triage), low-level binding-time rewrites like
-  CPS or The Trick (use binding-time-engineering), internal worklist/two-level
-  IR design (use specializer-architecture), termination/unfolding guards (use
-  unfolding-and-termination-safety), static analysis design (use
-  program-analysis-for-staging), deforestation/supercompilation (use
-  program-transformation-and-fusion), or pointer/closure/Prolog specialization
-  mechanics (use higher-order-and-imperative-pe).
+  Turn interpreters into compilers and compiler generators via Futamura projections (1–3),
+  direct generating extensions (cogen), binding-time-clean interpreter architecture, tower
+  collapse, and three-stage bootstrapping.
 ---
 
 # Futamura Projections, Interpreters & Generating Extensions

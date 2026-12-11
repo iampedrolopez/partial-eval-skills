@@ -1,17 +1,9 @@
 ---
 name: partial-eval-triage
 description: >-
-  Acts as the front-door engineering triage gate for deciding whether partial evaluation,
-  staging, JIT compilation, or code generation is worth building; diagnosing negligible
-  speedup or residual code bloat; spotting hidden implicit interpreters and multi-rate
-  pipelines; and validating specializers against Jones Optimality. Use before investing in
-  staging or codegen, or when auditing specialization ROI. Do NOT use for binding-time
-  refactoring (`binding-time-engineering`), infinite-unfolding fixes
-  (`unfolding-and-termination-safety`), supercompilation/fusion
-  (`program-transformation-and-fusion`), Futamura compiler generation
-  (`futamura-staged-compilation`), specializer IR design (`specializer-architecture`),
-  static analyses (`program-analysis-for-staging`), or C/closure/Prolog specializer
-  mechanics (`higher-order-and-imperative-pe`).
+  Decide whether partial evaluation, staging, JIT compilation, or code generation pays off;
+  diagnose negligible speedup or residual code bloat; spot hidden implicit interpreters; and
+  validate specializers against Jones Optimality.
 ---
 
 # Partial Evaluation Triage, Cost Economics & Optimality

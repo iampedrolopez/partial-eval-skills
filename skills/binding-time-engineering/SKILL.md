@@ -1,16 +1,9 @@
 ---
 name: binding-time-engineering
 description: >-
-  Guides semantics-preserving Binding-Time Improvements (BTIs) for subject programs—such as
-  The Trick, split name/value environments, partially static arity raising, selective CPS,
-  continuation-based reduction (redcps), dual eta-conversion, and mixline {S,M,D} diagnostics—when
-  a partial evaluator, Graal/Truffle interpreter, JAX/PyTorch compiler, or staged DSL fails to
-  fold static inputs or leaks dynamic taint. Use when refactoring subject code or prepasses to
-  separate static from dynamic computation; do NOT use for ROI triage (use partial-eval-triage),
-  infinite-unfolding fixes (use unfolding-and-termination-safety), superlinear pipeline fusion
-  (use program-transformation-and-fusion), interpreter/cogen architecture (use
-  futamura-staged-compilation or specializer-architecture), BTA/0-CFA analyzer internals (use
-  program-analysis-for-staging), or C-pointer/Prolog engine support (use higher-order-and-imperative-pe).
+  Apply semantics-preserving Binding-Time Improvements (The Trick, split environments, arity
+  raising, selective CPS, redcps, dual eta-conversion) when a specializer, JIT, or staged DSL
+  fails to fold static inputs or leaks dynamic taint.
 ---
 
 # Binding-Time Engineering & Semantics-Preserving Refactors (BTIs)

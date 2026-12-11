@@ -113,6 +113,19 @@ class TestValidateSkills(unittest.TestCase):
             errors, _ = vs.validate_repo(root, expected_item_count=2)
             self.assertTrue(any("missing 1 item(s): pe-002" in e for e in errors), errors)
 
+    def test_oversized_description_fails(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            sdir = _make_valid_skill(root)
+            long_desc = "Use this skill for testing catalog budget limits. " * 8
+            txt = (sdir / "SKILL.md").read_text(encoding="utf-8").replace(
+                "  Use when validating a minimal partial-evaluation skill fixture for automated testing and quality checks.",
+                f"  {long_desc}",
+            )
+            (sdir / "SKILL.md").write_text(txt, encoding="utf-8")
+            errors, _ = vs.validate_repo(root, expected_item_count=1)
+            self.assertTrue(any("description too long for catalog budget" in e for e in errors), errors)
+
     def test_pdf_outside_sources_fails_copyright_check(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

@@ -1,18 +1,9 @@
 ---
 name: higher-order-and-imperative-pe
 description: >-
-  Guides specialization, staged compilation, and symbolic execution of real-world language
-  features beyond toy cores: higher-order closures and escaping lambdas (Similix/Lambdamix),
-  imperative C pointers, mutable heaps, arrays, structs, and non-local side effects (C-mix),
-  and logic unification/backtracking rules (Logimix/Prolog). Use when specializing or designing
-  compilers for languages with first-class functions, mutable stores/pointers, or unification.
-  Do not use for ROI/optimality triage (use partial-eval-triage), general termination or
-  inlining loops (use unfolding-and-termination-safety), semantics-preserving BTI refactors
-  (use binding-time-engineering), multi-pass fusion/supercompilation (use
-  program-transformation-and-fusion), Futamura projections/cogen (use
-  futamura-staged-compilation), generic worklist/two-level IR design (use
-  specializer-architecture), or abstract-interpretation/0-CFA/points-to algorithm design
-  (use program-analysis-for-staging).
+  Specialize real-world language features beyond toy cores: higher-order closures and escaping
+  lambdas (Similix/Lambdamix), C pointers, mutable heaps, structs, and side effects (C-mix),
+  and Prolog unification/backtracking (Logimix).
 ---
 
 # Specializing Real Languages: Higher-Order Closures, C Pointers & Prolog
